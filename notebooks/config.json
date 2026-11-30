@@ -1,0 +1,13 @@
+{
+    "project": "DDEP-XOR",
+    "group": "baseline",
+    "shape_in": [14, 14],
+    "shape_out": [14, 14],
+    "num_classes": 10,
+    "dipoles_spacing": 0.75,
+    "dipole_sigma": 0.0,
+    "SNR": 0.0,
+    "lr": 0.05,
+    "batch_size": 16,
+    "epochs": 3
+}
