@@ -24,7 +24,6 @@ For a system of N dipoles, the dipole moments `p` are the solution of the linear
 ```
 M p = E        with   M = diag(a) + G
 ```
-
 | Symbol | Size  | Meaning |
 |--------|-------|---------|
 | `E`    | N     | External field driving each dipole |
@@ -50,7 +49,7 @@ Every dipole has a role:
    moments gives a field that pushes the output towards the target.
 3. **Nudged phase** — this field is injected back from the receivers and the new moments `p_β` are
    computed.
-4. **Local update** — the gradient for each dipole is `2 · Re(p₀,ᵢ · p_β,ᵢ)`.
+4. **Local update** — the gradient for each dipole is `2 · Re(p₀ · p_β)`.
 
 Because the system is reciprocal (`G` is symmetric), these two phases give the exact gradient
 without backpropagating through the matrix inversion. Emitters and obstacles are frozen; parameters
@@ -131,7 +130,6 @@ matches the current configuration; otherwise they are regenerated. The sub-folde
 mkdir -p notebooks/artifacts/{dataset,system,model}
 ```
 
-
 ## Hyperparameter studies
 
 `DDEP-Optuna.py` runs a grid search with [Optuna](https://optuna.org/) over the positional disorder
@@ -150,6 +148,7 @@ uv run python DDEP-Optuna.py
 ## Author
 
 Tim Tuuva — [tim.tuuva@epfl.ch](mailto:tim.tuuva@epfl.ch)
+Romain Fleury — [romain.fleury@epfl.ch](mailto:romain.fleury@epfl.ch)
 
 ## License
 
