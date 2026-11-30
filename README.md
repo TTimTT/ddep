@@ -60,8 +60,6 @@ and receivers are trained.
 The project targets **Python 3.14** and is managed with [uv](https://docs.astral.sh/uv/).
 
 ```bash
-git clone <repository-url> ddep
-cd ddep
 uv sync                 # installs the package and its dependencies
 uv sync --group dev     # optional: ruff, ty, nbconvert
 ```
