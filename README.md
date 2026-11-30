@@ -146,6 +146,7 @@ uv run python DDEP-Optuna.py
 ## Author
 
 Tim Tuuva — [tim.tuuva@epfl.ch](mailto:tim.tuuva@epfl.ch)
+
 Romain Fleury — [romain.fleury@epfl.ch](mailto:romain.fleury@epfl.ch)
 
 ## License
